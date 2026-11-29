@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiet Bot Mini</title>
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body>
+  <header>
+    <img src="icon.png" alt="" width="32" height="32">
+    <h1>Quiet Bot Mini</h1>
+    <span class="source"><span aria-hidden="true"></span>YouTube</span>
+  </header>
+  <main>
+    <div class="card">
+      <div class="track">
+        <div class="art" aria-hidden="true">
+          <span class="wave"><i></i><i></i><i></i><i></i><i></i></span>
+          <img id="thumbnail" alt="" hidden>
+        </div>
+        <div class="track-details">
+          <p id="status" role="status">Finding YouTube</p>
+          <h2 id="title">Looking for a video…</h2>
+          <button id="open" class="link" type="button" hidden>Open YouTube</button>
+        </div>
+      </div>
+      <div id="transport" hidden>
+        <label class="sr-only" for="seek">Video position</label>
+        <input id="seek" type="range" min="0" max="0" step="1" value="0" disabled>
+        <div class="time"><span id="elapsed">0:00</span><span id="duration">0:00</span></div>
+        <div class="controls">
+          <button class="control" id="previous" type="button" title="Previous video" aria-label="Previous video"><span class="glyph previous" aria-hidden="true"></span></button>
+          <button class="control primary" id="toggle" type="button" title="Play" aria-label="Play"><span id="play-glyph" class="glyph play" aria-hidden="true"></span></button>
+          <button class="control" id="next" type="button" title="Next video" aria-label="Next video"><span class="glyph next" aria-hidden="true"></span></button>
+          <button class="control mute" id="mute" type="button" title="Mute" aria-label="Mute"><span id="speaker-glyph" class="glyph speaker" aria-hidden="true"></span></button>
+        </div>
+      </div>
+    </div>
+    <div id="tab-row" hidden>
+      <label for="tabs">YouTube tab</label>
+      <select id="tabs"></select>
+    </div>
+    <p id="notice" role="status" hidden></p>
+  </main>
+</body>
+</html>

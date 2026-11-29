@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Quiet Bot Mini",
+  "version": "1.0.0",
+  "description": "Control YouTube playback from the Chrome toolbar.",
+  "permissions": ["scripting"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "icons": { "128": "icon.png" },
+  "action": {
+    "default_title": "Quiet Bot Mini",
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  }
+}

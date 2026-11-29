@@ -1,0 +1,11 @@
+*.exe
+*.dll
+*.pdb
+*.lnk
+*.zip
+.venv/
+__pycache__/
+daily-check-in/self-test-result.txt
+study-buddy/study-log.json*
+pdf-merge/engine/*
+!pdf-merge/engine/merge.py

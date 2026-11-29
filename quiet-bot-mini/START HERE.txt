@@ -1,0 +1,16 @@
+Quiet Bot Mini
+
+1. Extract the ZIP to a folder you can keep.
+2. In Chrome, open chrome://extensions.
+3. Turn on Developer mode, choose Load unpacked, and select the extracted
+   Quiet Bot Mini folder that contains manifest.json.
+4. Open the puzzle-piece menu in Chrome and pin Quiet Bot Mini.
+
+Play a regular YouTube video, switch to another Chrome tab, then click
+the Quiet Bot Mini icon. The popup can play or pause playback, skip to
+YouTube's next video, return to the previous playlist video, mute, and
+seek. The previous button restarts the current video outside a playlist.
+When multiple YouTube videos are open, use the tab selector in the popup.
+
+The extension works with regular www.youtube.com watch pages and
+playlists. The toolbar popup closes when you click outside it.
